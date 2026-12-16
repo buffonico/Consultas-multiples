@@ -1,0 +1,248 @@
+Server [localhost]:
+Database [postgres]:
+Port [5432]:
+Username [postgres]:
+Contraseña para usuario postgres:
+psql (18.3)
+ADVERTENCIA: El código de página de la consola (850) difiere del código
+            de página de Windows (1252).
+            Los caracteres de 8 bits pueden funcionar incorrectamente.
+            Vea la página de referencia de psql «Notes for Windows users»
+            para obtener más detalles.
+Digite «help» para obtener ayuda.
+
+postgres=# CREATE DATABASE desafio3_israel_aguilera_111;
+CREATE DATABASE
+postgres=# \c desafio3_israel_aguilera_111;
+Ahora está conectado a la base de datos «desafio3_israel_aguilera_111» con el usuario «postgres».
+desafio3_israel_aguilera_111=# CREATE TABLE usuarios (
+desafio3_israel_aguilera_111(#     id SERIAL,
+desafio3_israel_aguilera_111(#     email VARCHAR,
+desafio3_israel_aguilera_111(#     nombre VARCHAR,
+desafio3_israel_aguilera_111(#     apellido VARCHAR,
+desafio3_israel_aguilera_111(#     rol VARCHAR
+desafio3_israel_aguilera_111(# );
+CREATE TABLE
+desafio3_israel_aguilera_111=# INSERT INTO usuarios (email, nombre, apellido, rol)
+desafio3_israel_aguilera_111-# VALUES ('juan.perez@email.com', 'Juan', 'Perez', 'administrador');
+INSERT 0 1
+desafio3_israel_aguilera_111=#
+desafio3_israel_aguilera_111=# INSERT INTO usuarios (email, nombre, apellido, rol)
+desafio3_israel_aguilera_111-# VALUES ('mario.gonzalez@email.com', 'Mario', 'González', 'usuario');
+INSERT 0 1
+desafio3_israel_aguilera_111=#
+desafio3_israel_aguilera_111=# INSERT INTO usuarios (email, nombre, apellido, rol)
+desafio3_israel_aguilera_111-# VALUES ('carlos.soto@email.com', 'Carlos', 'Soto', 'usuario');
+INSERT 0 1
+desafio3_israel_aguilera_111=#
+desafio3_israel_aguilera_111=# INSERT INTO usuarios (email, nombre, apellido, rol)
+desafio3_israel_aguilera_111-# VALUES ('ivan.diaz@email.com', 'Ivan', 'Diaz', 'usuario');
+INSERT 0 1
+desafio3_israel_aguilera_111=#
+desafio3_israel_aguilera_111=# INSERT INTO usuarios (email, nombre, apellido, rol)
+desafio3_israel_aguilera_111-# VALUES ('pablo.roble@email.com', 'Pablo', 'Robles', 'usuario');
+INSERT 0 1
+desafio3_israel_aguilera_111=# CREATE TABLE posts (
+desafio3_israel_aguilera_111(#     id SERIAL,
+desafio3_israel_aguilera_111(#     titulo VARCHAR,
+desafio3_israel_aguilera_111(#     contenido TEXT,
+desafio3_israel_aguilera_111(#     fecha_creacion TIMESTAMP,
+desafio3_israel_aguilera_111(#     fecha_actualizacion TIMESTAMP,
+desafio3_israel_aguilera_111(#     destacado BOOLEAN,
+desafio3_israel_aguilera_111(#     usuario_id BIGINT
+desafio3_israel_aguilera_111(# );
+CREATE TABLE
+desafio3_israel_aguilera_111=# INSERT INTO posts (titulo, contenido, fecha_creacion, fecha_actualizacion, destacado, usuario_id)
+desafio3_israel_aguilera_111-# VALUES (
+desafio3_israel_aguilera_111(#     'Introducción a la IA',
+desafio3_israel_aguilera_111(#     'Guía inicial para dar tus primeros pasos en la IA.',
+desafio3_israel_aguilera_111(#     '2026-12-08 18:00:00',
+desafio3_israel_aguilera_111(#     '2026-12-10 21:00:00',
+desafio3_israel_aguilera_111(#     true,
+desafio3_israel_aguilera_111(#     1
+desafio3_israel_aguilera_111(# );
+INSERT 0 1
+desafio3_israel_aguilera_111=# INSERT INTO posts (titulo, contenido, fecha_creacion, fecha_actualizacion, destacado, usuario_id)
+desafio3_israel_aguilera_111-# VALUES (
+desafio3_israel_aguilera_111(#     'Desarrollo con IA',
+desafio3_israel_aguilera_111(#     'Cómo comenzar a desarrollar con IA.',
+desafio3_israel_aguilera_111(#     '2026-12-11 18:00:00',
+desafio3_israel_aguilera_111(#     '2026-12-13 21:00:00',
+desafio3_israel_aguilera_111(#     true,
+desafio3_israel_aguilera_111(#     1
+desafio3_israel_aguilera_111(# );
+INSERT 0 1
+desafio3_israel_aguilera_111=# INSERT INTO posts (titulo, contenido, fecha_creacion, fecha_actualizacion, destacado, usuario_id)
+desafio3_israel_aguilera_111-# VALUES (
+desafio3_israel_aguilera_111(#     'Automatizar con IA',
+desafio3_israel_aguilera_111(#     'Uso de automatizaciones con IA.',
+desafio3_israel_aguilera_111(#     '2026-12-15 18:00:00',
+desafio3_israel_aguilera_111(#     '2024-12-17 21:00:00',
+desafio3_israel_aguilera_111(#     false,
+desafio3_israel_aguilera_111(#     2
+desafio3_israel_aguilera_111(# );
+INSERT 0 1
+desafio3_israel_aguilera_111=# INSERT INTO posts (titulo, contenido, fecha_creacion, fecha_actualizacion, destacado, usuario_id)
+desafio3_israel_aguilera_111-# VALUES (
+desafio3_israel_aguilera_111(#     'Consultas SQL con IA',
+desafio3_israel_aguilera_111(#     'Generar consultas con IA.',
+desafio3_israel_aguilera_111(#     '2026-12-18 18:00:00',
+desafio3_israel_aguilera_111(#     '2026-12-20 21:00:00',
+desafio3_israel_aguilera_111(#     false,
+desafio3_israel_aguilera_111(#     3
+desafio3_israel_aguilera_111(# );
+INSERT 0 1
+desafio3_israel_aguilera_111=# INSERT INTO posts (titulo, contenido, fecha_creacion, fecha_actualizacion, destacado, usuario_id)
+desafio3_israel_aguilera_111-# VALUES (
+desafio3_israel_aguilera_111(#     'Uso de IA avanzado',
+desafio3_israel_aguilera_111(#     'Manejo avanzado de la IA con CLAUDE.',
+desafio3_israel_aguilera_111(#     '2026-12-23 18:00:00',
+desafio3_israel_aguilera_111(#     '2026-12-26 21:00:00',
+desafio3_israel_aguilera_111(#     false,
+desafio3_israel_aguilera_111(#     NULL
+desafio3_israel_aguilera_111(# );
+INSERT 0 1
+desafio3_israel_aguilera_111=# CREATE TABLE comentarios (
+desafio3_israel_aguilera_111(#     id SERIAL,
+desafio3_israel_aguilera_111(#     contenido TEXT,
+desafio3_israel_aguilera_111(#     fecha_creacion TIMESTAMP,
+desafio3_israel_aguilera_111(#     usuario_id BIGINT,
+desafio3_israel_aguilera_111(#     post_id BIGINT
+desafio3_israel_aguilera_111(# );
+CREATE TABLE
+desafio3_israel_aguilera_111=# INSERT INTO comentarios (contenido, fecha_creacion, usuario_id, post_id)
+desafio3_israel_aguilera_111-# VALUES ('introducción de la IA para principiantes.', '2026-12-11 12:00:00', 1, 1);
+INSERT 0 1
+desafio3_israel_aguilera_111=#
+desafio3_israel_aguilera_111=# INSERT INTO comentarios (contenido, fecha_creacion, usuario_id, post_id)
+desafio3_israel_aguilera_111-# VALUES ('Explicacion de todos los tema de desarrollo con IA.', '2024-12-13 15:00:00', 2, 1);
+INSERT 0 1
+desafio3_israel_aguilera_111=#
+desafio3_israel_aguilera_111=# INSERT INTO comentarios (contenido, fecha_creacion, usuario_id, post_id)
+desafio3_israel_aguilera_111-# VALUES ('Muy buena forma de implementar automatizacion con IA.', '2026-12-18 12:00:00', 3, 1);
+INSERT 0 1
+desafio3_israel_aguilera_111=#
+desafio3_israel_aguilera_111=# -- Comentarios 4 y 5: post 2, usuarios 1 y 2 respectivamente.
+desafio3_israel_aguilera_111=# INSERT INTO comentarios (contenido, fecha_creacion, usuario_id, post_id)
+desafio3_israel_aguilera_111-# VALUES ('Excelente forma de aplicar desarrollo de bd con IA.', '2026-12-22 10:00:00', 1, 2);
+INSERT 0 1
+desafio3_israel_aguilera_111=#
+desafio3_israel_aguilera_111=# INSERT INTO comentarios (contenido, fecha_creacion, usuario_id, post_id)
+desafio3_israel_aguilera_111-# VALUES ('Listos para el manejo avanzado de CLAUDE.', '2026-12-27 19:00:00', 2, 2);
+INSERT 0 1
+desafio3_israel_aguilera_111=#
+desafio3_israel_aguilera_111=# SELECT usuarios.nombre, usuarios.email, posts.titulo, posts.contenido
+desafio3_israel_aguilera_111-# FROM usuarios INNER JOIN posts ON usuarios.id = posts.usuario_id;
+ nombre |          email           |        titulo        |                     contenido
+--------+--------------------------+----------------------+----------------------------------------------------
+ Juan   | juan.perez@email.com     | Introducción a la IA | Guía inicial para dar tus primeros pasos en la IA.
+ Juan   | juan.perez@email.com     | Desarrollo con IA    | Cómo comenzar a desarrollar con IA.
+ Mario  | mario.gonzalez@email.com | Automatizar con IA   | Uso de automatizaciones con IA.
+ Carlos | carlos.soto@email.com    | Consultas SQL con IA | Generar consultas con IA.
+(4 filas)
+
+
+desafio3_israel_aguilera_111=# SELECT posts.id, posts.titulo, posts.contenido
+desafio3_israel_aguilera_111-# FROM posts INNER JOIN usuarios ON posts.usuario_id = usuarios.id
+desafio3_israel_aguilera_111-# WHERE usuarios.rol = 'administrador';
+ id |        titulo        |                     contenido
+----+----------------------+----------------------------------------------------
+  1 | Introducción a la IA | Guía inicial para dar tus primeros pasos en la IA.
+  2 | Desarrollo con IA    | Cómo comenzar a desarrollar con IA.
+(2 filas)
+
+
+desafio3_israel_aguilera_111=#
+desafio3_israel_aguilera_111=#
+desafio3_israel_aguilera_111=# SELECT usuarios.id, usuarios.email, COUNT(posts.id)
+desafio3_israel_aguilera_111-# FROM usuarios LEFT JOIN posts ON usuarios.id = posts.usuario_id
+desafio3_israel_aguilera_111-# GROUP BY usuarios.id, usuarios.email;
+ id |          email           | count
+----+--------------------------+-------
+  4 | ivan.diaz@email.com      |     0
+  1 | juan.perez@email.com     |     2
+  3 | carlos.soto@email.com    |     1
+  5 | pablo.roble@email.com    |     0
+  2 | mario.gonzalez@email.com |     1
+(5 filas)
+
+
+desafio3_israel_aguilera_111=#
+desafio3_israel_aguilera_111=#
+desafio3_israel_aguilera_111=# SELECT usuarios.email
+desafio3_israel_aguilera_111-# FROM usuarios INNER JOIN posts ON usuarios.id = posts.usuario_id GROUP BY usuarios.id, usuarios.email
+desafio3_israel_aguilera_111-# ORDER BY COUNT(posts.id) DESC
+desafio3_israel_aguilera_111-# LIMIT 1;
+        email
+----------------------
+ juan.perez@email.com
+(1 fila)
+
+
+desafio3_israel_aguilera_111=#
+desafio3_israel_aguilera_111=#
+desafio3_israel_aguilera_111=# SELECT usuarios.id, usuarios.email, MAX(posts.fecha_creacion)
+desafio3_israel_aguilera_111-# FROM usuarios INNER JOIN posts ON usuarios.id = posts.usuario_id
+desafio3_israel_aguilera_111-# GROUP BY usuarios.id, usuarios.email;
+ id |          email           |         max
+----+--------------------------+---------------------
+  1 | juan.perez@email.com     | 2026-12-11 18:00:00
+  3 | carlos.soto@email.com    | 2026-12-18 18:00:00
+  2 | mario.gonzalez@email.com | 2026-12-15 18:00:00
+(3 filas)
+
+
+desafio3_israel_aguilera_111=#
+desafio3_israel_aguilera_111=#
+desafio3_israel_aguilera_111=# SELECT posts.titulo, posts.contenido FROM posts INNER JOIN comentarios ON posts.id = comentarios.post_id
+desafio3_israel_aguilera_111-# GROUP BY posts.id, posts.titulo, posts.contenido
+desafio3_israel_aguilera_111-# ORDER BY COUNT(comentarios.id) DESC
+desafio3_israel_aguilera_111-# LIMIT 1;
+        titulo        |                     contenido
+----------------------+----------------------------------------------------
+ Introducción a la IA | Guía inicial para dar tus primeros pasos en la IA.
+(1 fila)
+
+
+desafio3_israel_aguilera_111=#
+desafio3_israel_aguilera_111=#
+desafio3_israel_aguilera_111=# SELECT posts.titulo, posts.contenido AS contenido_post, comentarios.contenido AS contenido_comentario, usuarios.email
+desafio3_israel_aguilera_111-# FROM posts INNER JOIN comentarios ON posts.id = comentarios.post_id INNER JOIN usuarios ON comentarios.usuario_id = usuarios.id;
+        titulo        |                   contenido_post                   |                 contenido_comentario                  |          email
+----------------------+----------------------------------------------------+-------------------------------------------------------+--------------------------
+ Introducción a la IA | Guía inicial para dar tus primeros pasos en la IA. | introducción de la IA para principiantes.             | juan.perez@email.com
+ Introducción a la IA | Guía inicial para dar tus primeros pasos en la IA. | Explicacion de todos los tema de desarrollo con IA.   | mario.gonzalez@email.com
+ Introducción a la IA | Guía inicial para dar tus primeros pasos en la IA. | Muy buena forma de implementar automatizacion con IA. | carlos.soto@email.com
+ Desarrollo con IA    | Cómo comenzar a desarrollar con IA.                | Excelente forma de aplicar desarrollo de bd con IA.   | juan.perez@email.com
+ Desarrollo con IA    | Cómo comenzar a desarrollar con IA.                | Listos para el manejo avanzado de CLAUDE.             | mario.gonzalez@email.com
+(5 filas)
+
+
+desafio3_israel_aguilera_111=#
+desafio3_israel_aguilera_111=#
+desafio3_israel_aguilera_111=# SELECT usuarios.email, comentarios.contenido FROM usuarios INNER JOIN comentarios ON usuarios.id = comentarios.usuario_id WHERE comentarios.fecha_creacion = (
+desafio3_israel_aguilera_111(#     SELECT MAX(fecha_creacion)
+desafio3_israel_aguilera_111(#     FROM comentarios
+desafio3_israel_aguilera_111(#     WHERE usuario_id = usuarios.id
+desafio3_israel_aguilera_111(# );
+          email           |                       contenido
+--------------------------+-------------------------------------------------------
+ juan.perez@email.com     | Excelente forma de aplicar desarrollo de bd con IA.
+ mario.gonzalez@email.com | Listos para el manejo avanzado de CLAUDE.
+ carlos.soto@email.com    | Muy buena forma de implementar automatizacion con IA.
+(3 filas)
+
+
+desafio3_israel_aguilera_111=#
+desafio3_israel_aguilera_111=#
+desafio3_israel_aguilera_111=# SELECT usuarios.email FROM usuarios LEFT JOIN comentarios ON usuarios.id = comentarios.usuario_id
+desafio3_israel_aguilera_111-# GROUP BY usuarios.id, usuarios.email
+desafio3_israel_aguilera_111-# HAVING COUNT(comentarios.id) = 0;
+         email
+-----------------------
+ ivan.diaz@email.com
+ pablo.roble@email.com
+(2 filas)
+
+
+desafio3_israel_aguilera_111=#
